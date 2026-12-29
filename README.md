@@ -13,6 +13,8 @@ curl -O https://raw.githubusercontent.com/aivoicedb/article-to-podcast-elevenlab
 python article2podcast.py https://www.paulgraham.com/greatwork.html
 ```
 
+In PowerShell, use `curl.exe` instead of `curl`.
+
 ```text
 How to Do Great Work
   66,532 characters, about 57 min
