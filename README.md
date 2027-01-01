@@ -77,7 +77,7 @@ Avoid ElevenLabs Default voices such as George and Sarah. They expire on Decembe
 - It skips menus, tables, code and link lists. Some sites still leave a stray line, so check with `--show`.
 - Finished parts are kept in `podcast/parts`. If a run stops, run it again and you won't pay for them twice.
 - The default model is `eleven_v4`. Use `--model` to change it. `--help` lists every option.
-- The minutes are estimates.
+- The minutes are estimates. See [voices for podcasts](https://aivoicedb.com/guides/podcasts-and-ai-companions) and [what text to speech costs](https://aivoicedb.com/cost/text-to-speech).
 
 ## Who makes this
 
